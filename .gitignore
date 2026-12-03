@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+local.settings.json
+
+# Data and tools
+data/sample_docs/*.pdf
+.ipynb_checkpoints/
+__azurite_db*
+__blobstorage__/
+__queuestorage__/
